@@ -1,0 +1,10 @@
+streamlit
+librosa
+matplotlib
+numpy
+soundfile
+pydub
+imageio-ffmpeg
+reportlab
+openpyxl
+python-docx
